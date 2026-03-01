@@ -1,20 +1,28 @@
-# ETL Project using AWS S3 and AWS Glue
+# AWS ETL Project using S3 and Glue
 
-## Project Overview
-This project demonstrates an ETL (Extract, Transform, Load) pipeline built using
-AWS services to process and transform raw data into structured output.
+## 📌 Project Overview
+Designed and implemented an end-to-end ETL (Extract, Transform, Load) pipeline using AWS services to process raw data and generate structured datasets for analytical reporting.
 
-## Tools & Technologies
+## 🛠 Tools & Technologies
 - AWS S3
-- AWS Glue
+- AWS Glue (Crawler & ETL Job)
+- AWS IAM
 - Python
-- ETL Pipeline
+- ETL Pipeline Architecture
 
-## Workflow
-1. Raw data stored in AWS S3
-2. AWS Glue job extracts and transforms the data
-3. Transformed data stored back into S3
-4. Output data used for analysis
+## 🔄 ETL Workflow
 
-## Screenshots
-Screenshots of S3 buckets, Glue jobs, job runs, and outputs are available in this repository.
+1. Raw datasets stored in Amazon S3 bucket.
+2. AWS Glue Crawler created metadata catalog.
+3. Glue ETL job performed data cleaning and transformation.
+4. Transformed data written back to S3.
+5. Structured output prepared for downstream analytics.
+
+## 📊 Key Learning Outcomes
+- Hands-on experience with AWS cloud services.
+- Built scalable ETL workflow.
+- Automated data transformation process.
+- Strengthened understanding of data engineering concepts.
+
+## 📷 Screenshots
+Screenshots of S3 buckets, Glue jobs, job runs, and output datasets are included in this repository.
